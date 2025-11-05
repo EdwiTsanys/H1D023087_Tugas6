@@ -1,9 +1,7 @@
 # Proses Passing Data dari Form menuju Tampilan
 
 ## Identitas
-Nama: M Edwi Tsanystya Raihan
-NIM : H1D023087
-Shift A => F
+M Edwi Tsanystya Raihan | H1D023087 | Shift A => F
 
 ## Penjelasan Proses
 
